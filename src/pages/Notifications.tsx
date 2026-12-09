@@ -103,15 +103,15 @@ export const Notifications: React.FC = () => {
                 onClick={() => handleNotificationClick(item)}
                 className={`w-full text-left rounded-[22px] p-4 border transition-all flex items-start gap-3.5 ${
                   item.isRead
-                    ? 'bg-[#FBF7E9] border-[#173F20]/8 opacity-85'
-                    : 'bg-[#FFFDF5] border-[#477A35]/25 soft-card-shadow'
+                    ? 'bg-[#FBF7E9] border-[#173F20]/12 opacity-85'
+                    : 'bg-[#FFFDF5] border-[#477A35]/45 soft-card-shadow'
                 }`}
               >
                 <div
                   className={`w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 ${
                     item.isRead
-                      ? 'bg-[#E5E9DA] text-[#556653]'
-                      : 'bg-[#DCE6CA] text-[#173F20]'
+                      ? 'bg-[#A8B98A]/35 text-[#263326]'
+                      : 'bg-[#477A35] text-[#FFFDF5]'
                   }`}
                 >
                   {getCategoryIcon(item.category)}
@@ -119,11 +119,11 @@ export const Notifications: React.FC = () => {
 
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-2">
-                    <h3 className="text-[14px] font-bold text-[#173F20] truncate">
+                    <h3 className="text-[14px] font-extrabold text-[#173F20] truncate">
                       {item.title}
                     </h3>
                     <div className="flex items-center gap-1.5 shrink-0">
-                      <span className="text-[11px] font-medium text-[#556653] tabular-nums">
+                      <span className="text-[11px] font-semibold text-[#477A35] tabular-nums">
                         {item.timeLabel}
                       </span>
                       {!item.isRead && (

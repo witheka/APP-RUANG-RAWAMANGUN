@@ -101,10 +101,10 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
 
           {/* Activity summary for chosen day */}
           {selectedCourse && (
-            <div className="bg-[#FFFDF5] rounded-[18px] px-3.5 py-2.5 border border-[#173F20]/8 flex items-center justify-between gap-2 text-[12px]">
+            <div className="bg-[#FFFDF5] rounded-[18px] px-3.5 py-2.5 border border-[#173F20]/14 flex items-center justify-between gap-2 text-[12px]">
               <div className="min-w-0">
                 <span className="font-bold text-[#173F20]">{selectedCourse.fullDate}: </span>
-                <span className="text-[#4C5C4A]">
+                <span className="text-[#263326]">
                   {selectedCourse.syllabus.find((s) => !s.completed)?.topic ||
                     selectedCourse.name}
                 </span>
@@ -124,17 +124,17 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
         {userRole === 'pj' && (
           <section
             aria-label="Fitur Khusus PJ"
-            className="bg-[#FFFDF5] rounded-[22px] p-4 border border-[#173F20]/15 soft-card-shadow flex items-center justify-between gap-3"
+            className="bg-[#FFFDF5] rounded-[22px] p-4 border-2 border-[#173F20]/20 soft-card-shadow flex items-center justify-between gap-3"
           >
             <div className="flex items-center gap-3 min-w-0">
-              <div className="w-10 h-10 rounded-2xl bg-[#E2EAD3] text-[#173F20] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-2xl bg-[#A8B98A] text-[#173F20] flex items-center justify-center shrink-0">
                 <ClipboardList className="w-5 h-5" strokeWidth={2.2} />
               </div>
               <div className="min-w-0">
-                <h3 className="text-[15px] font-bold text-[#173F20] leading-tight">
+                <h3 className="text-[15px] font-extrabold text-[#173F20] leading-tight">
                   Fitur Khusus PJ
                 </h3>
-                <p className="text-[12px] text-[#4C5C4A] mt-0.5 leading-snug">
+                <p className="text-[12px] text-[#263326] mt-0.5 leading-snug">
                   Kelola kebutuhan dan administrasi kelasmu.
                 </p>
               </div>
@@ -142,7 +142,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
             <button
               type="button"
               onClick={onOpenKelolaKelas}
-              className="min-h-[42px] px-4 rounded-2xl bg-[#173F20] hover:bg-[#23542E] text-[#FFFDF5] text-[13px] font-bold whitespace-nowrap shrink-0 transition-colors active:scale-[0.98]"
+              className="min-h-[42px] px-4 rounded-2xl bg-[#173F20] hover:bg-[#102E16] text-[#FFFDF5] text-[13px] font-bold whitespace-nowrap shrink-0 transition-colors active:scale-[0.98]"
             >
               Kelola Kelas
             </button>
@@ -190,12 +190,12 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
                 <span className="text-[12px] font-semibold text-[#477A35]">
                   {detailCourse.code} • {detailCourse.sks} SKS
                 </span>
-                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#E2F0DB] text-[#173F20]">
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#477A35] text-[#FFFDF5]">
                   {detailCourse.status}
                 </span>
               </div>
               <p className="text-[14px] font-bold text-[#173F20]">{detailCourse.lecturer}</p>
-              <div className="flex flex-wrap gap-x-4 gap-y-1.5 text-[12px] text-[#4C5C4A]">
+              <div className="flex flex-wrap gap-x-4 gap-y-1.5 text-[12px] text-[#263326]">
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="w-3.5 h-3.5 text-[#477A35]" />
                   {detailCourse.dayLabel}, {detailCourse.time}
@@ -277,7 +277,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
                         setDetailCourse(null);
                         setDetailAssignment(task);
                       }}
-                      className="w-full text-left bg-[#DCE6CA] rounded-2xl p-3.5 flex items-center justify-between gap-2"
+                      className="w-full text-left bg-[#A8B98A] rounded-2xl p-3.5 flex items-center justify-between gap-2"
                     >
                       <div>
                         <p className="text-[13px] font-bold text-[#173F20]">{task.title}</p>
@@ -348,7 +348,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
               </div>
             </div>
 
-            <div className="bg-[#E2EAD3] rounded-2xl p-4">
+            <div className="bg-[#A8B98A] rounded-2xl p-4">
               <p className="text-[12px] font-bold text-[#173F20]">Informasi Tambahan</p>
               <p className="text-[13px] text-[#263326] mt-1 leading-relaxed">
                 {detailAssignment.notes}
@@ -390,7 +390,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
         title="Kalender Akademik & Silabus"
       >
         <div className="space-y-3">
-          <div className="bg-[#DCE6CA] rounded-2xl p-3.5 flex items-center gap-3">
+          <div className="bg-[#A8B98A] rounded-2xl p-3.5 flex items-center gap-3">
             <CalendarDays className="w-5 h-5 text-[#173F20] shrink-0" />
             <div>
               <p className="text-[13px] font-bold text-[#173F20]">Desember 2026 • Pekan 14</p>
@@ -435,7 +435,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
         title="Rekap Presensi Mahasiswa"
       >
         <div className="space-y-3">
-          <div className="bg-[#E2EAD3] rounded-2xl p-4 flex items-center justify-between">
+          <div className="bg-[#A8B98A] rounded-2xl p-4 flex items-center justify-between">
             <div>
               <p className="text-[12px] font-semibold text-[#263326]/80">Persentase Kehadiran</p>
               <p className="text-[28px] font-extrabold text-[#173F20] tabular-nums">

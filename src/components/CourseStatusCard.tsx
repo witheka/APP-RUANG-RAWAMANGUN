@@ -10,24 +10,24 @@ interface CourseStatusCardProps {
 export const CourseStatusCard: React.FC<CourseStatusCardProps> = ({ course, onClick }) => {
   const statusStyles = {
     'On Time': {
-      bg: 'bg-[#E2F0DB]',
-      text: 'text-[#173F20]',
-      dot: 'bg-[#477A35]',
+      bg: 'bg-[#477A35]',
+      text: 'text-[#FFFDF5]',
+      dot: 'bg-[#F5E99A]',
     },
     'Pindah Ruang': {
       bg: 'bg-[#F5E99A]',
       text: 'text-[#173F20]',
-      dot: 'bg-[#9C7A14]',
+      dot: 'bg-[#173F20]',
     },
     Daring: {
-      bg: 'bg-[#E3EDF2]',
-      text: 'text-[#1D4052]',
-      dot: 'bg-[#2E7496]',
+      bg: 'bg-[#173F20]',
+      text: 'text-[#FFFDF5]',
+      dot: 'bg-[#A8B98A]',
     },
     Reschedule: {
-      bg: 'bg-[#F9E2DC]',
-      text: 'text-[#6D2316]',
-      dot: 'bg-[#C44536]',
+      bg: 'bg-[#D64545]',
+      text: 'text-[#FFFDF5]',
+      dot: 'bg-[#FFFDF5]',
     },
   }[course.status];
 
@@ -35,26 +35,26 @@ export const CourseStatusCard: React.FC<CourseStatusCardProps> = ({ course, onCl
     <button
       type="button"
       onClick={onClick}
-      className="w-full text-left bg-[#FFFDF5] rounded-[22px] p-4 soft-card-shadow border border-[#173F20]/8 hover:border-[#477A35]/35 active:scale-[0.99] transition-all flex items-center justify-between gap-3"
+      className="w-full text-left bg-[#FFFDF5] rounded-[22px] p-4 soft-card-shadow border border-[#173F20]/15 hover:border-[#477A35] active:scale-[0.99] transition-all flex items-center justify-between gap-3"
     >
       <div className="min-w-0 flex-1">
         <div className="flex items-center justify-between gap-2 mb-1.5">
-          <span className="text-[12px] font-semibold text-[#5A6B58]">Status Kelas</span>
+          <span className="text-[12px] font-bold text-[#477A35]">Status Kelas</span>
           <span
-            className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold whitespace-nowrap ${statusStyles.bg} ${statusStyles.text}`}
+            className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold whitespace-nowrap ${statusStyles.bg} ${statusStyles.text}`}
           >
             <span className={`w-1.5 h-1.5 rounded-full ${statusStyles.dot}`} aria-hidden="true" />
             {course.status}
           </span>
         </div>
-        <h3 className="text-[17px] font-bold text-[#173F20] leading-snug truncate">
+        <h3 className="text-[17px] font-extrabold text-[#173F20] leading-snug truncate">
           {course.name}
         </h3>
-        <p className="text-[13px] text-[#4C5C4A] mt-0.5 tabular-nums truncate">
+        <p className="text-[13px] font-medium text-[#263326] mt-0.5 tabular-nums truncate">
           {course.dayLabel}, {course.time} • {course.room}
         </p>
       </div>
-      <div className="w-9 h-9 rounded-full bg-[#FBF7E9] flex items-center justify-center text-[#173F20] shrink-0">
+      <div className="w-9 h-9 rounded-full bg-[#FBF7E9] border border-[#173F20]/12 flex items-center justify-center text-[#173F20] shrink-0">
         <ChevronRight className="w-5 h-5" />
       </div>
     </button>

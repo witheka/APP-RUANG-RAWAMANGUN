@@ -181,42 +181,42 @@ export const KelolaKelas: React.FC<KelolaKelasProps> = ({ onBack }) => {
       title: 'Kelola Jadwal',
       description: 'Perbarui agenda, jam kuliah, status kelas, dan perubahan ruangan.',
       icon: <CalendarClock className="w-5 h-5" />,
-      accent: 'bg-[#E2EAD3]',
+      accent: 'bg-[#A8B98A]',
     },
     {
       id: 'presensi',
       title: 'Rekap Presensi',
       description: 'Input kehadiran mahasiswa (Hadir, Izin, Sakit, Alpa) & cek persentase.',
       icon: <ClipboardCheck className="w-5 h-5" />,
-      accent: 'bg-[#F5E99A]/70',
+      accent: 'bg-[#F5E99A]',
     },
     {
       id: 'tugas',
       title: 'Kelola Tugas',
       description: 'Tambah tugas baru, tentukan deadline, dan pantau pengumpulan kelas.',
       icon: <FilePlus2 className="w-5 h-5" />,
-      accent: 'bg-[#E2EAD3]',
+      accent: 'bg-[#A8B98A]',
     },
     {
       id: 'presentasi',
       title: 'Giliran Presentasi',
       description: 'Tambah kelompok dan atur urutan serta tanggal presentasi.',
       icon: <Presentation className="w-5 h-5" />,
-      accent: 'bg-[#F5E99A]/70',
+      accent: 'bg-[#F5E99A]',
     },
     {
       id: 'pengumuman',
       title: 'Pengumuman Kelas',
       description: 'Buat, sunting, atau hapus pengumuman untuk seluruh mahasiswa.',
       icon: <Megaphone className="w-5 h-5" />,
-      accent: 'bg-[#E2EAD3]',
+      accent: 'bg-[#A8B98A]',
     },
     {
       id: 'mahasiswa',
       title: 'Daftar Mahasiswa',
       description: 'Lihat peserta kelas lengkap dengan NIM dan keaktifan.',
       icon: <Users className="w-5 h-5" />,
-      accent: 'bg-[#F5E99A]/70',
+      accent: 'bg-[#F5E99A]',
     },
   ];
 
@@ -535,7 +535,7 @@ export const KelolaKelas: React.FC<KelolaKelasProps> = ({ onBack }) => {
 
           <form
             onSubmit={handleCreatePresentation}
-            className="bg-[#E2EAD3] rounded-2xl p-3.5 space-y-2.5"
+            className="bg-[#A8B98A] rounded-2xl p-3.5 space-y-2.5"
           >
             <h3 className="text-[13px] font-bold text-[#173F20]">Tambah Kelompok Baru</h3>
             <div className="grid grid-cols-2 gap-2">

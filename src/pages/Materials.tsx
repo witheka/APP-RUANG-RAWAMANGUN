@@ -248,7 +248,7 @@ export const Materials: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setFlashcardFlipped((prev) => !prev)}
-                  className="w-full min-h-[140px] rounded-2xl p-5 bg-[#DCE6CA] border border-[#173F20]/15 text-center flex flex-col items-center justify-center gap-2 transition-colors"
+                  className="w-full min-h-[140px] rounded-2xl p-5 bg-[#A8B98A] border border-[#173F20]/20 text-center flex flex-col items-center justify-center gap-2 transition-colors"
                 >
                   <span className="text-[11px] font-bold text-[#477A35]">
                     {flashcardFlipped ? 'JAWABAN' : 'PERTANYAAN'} (Ketuk untuk balik)

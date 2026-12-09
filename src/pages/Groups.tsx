@@ -263,7 +263,7 @@ export const Groups: React.FC = () => {
                         onClick={() => toggleInviteCandidate(cand.id, cand.name)}
                         className={`min-h-[42px] rounded-xl text-[12px] font-bold flex items-center justify-center gap-1.5 transition-colors ${
                           isInvited
-                            ? 'bg-[#DCE6CA] text-[#173F20]'
+                            ? 'bg-[#A8B98A] text-[#173F20]'
                             : 'bg-[#173F20] text-[#FFFDF5]'
                         }`}
                       >
@@ -366,7 +366,7 @@ export const Groups: React.FC = () => {
         <main className="px-4 pt-3 space-y-4">
           {bookingSuccessData ? (
             <div className="bg-[#FFFDF5] rounded-[24px] p-5 border border-[#477A35]/25 soft-card-shadow space-y-3 text-center">
-              <div className="w-12 h-12 rounded-2xl bg-[#E2F0DB] text-[#173F20] flex items-center justify-center mx-auto">
+              <div className="w-12 h-12 rounded-2xl bg-[#477A35] text-[#FFFDF5] flex items-center justify-center mx-auto">
                 <CalendarCheck className="w-6 h-6" />
               </div>
               <h2 className="text-[17px] font-bold text-[#173F20]">
@@ -577,17 +577,17 @@ export const Groups: React.FC = () => {
           <button
             type="button"
             onClick={() => setDetailAgenda(latestAgenda)}
-            className="w-full text-left bg-[#DCE6CA] hover:bg-[#D2DFBC] rounded-[22px] p-4 soft-card-shadow border border-[#477A35]/15 flex items-center gap-3.5 active:scale-[0.99] transition-all"
+            className="w-full text-left bg-[#A8B98A] hover:bg-[#9CB07B] rounded-[22px] p-4 soft-card-shadow border border-[#173F20]/15 flex items-center gap-3.5 active:scale-[0.99] transition-all"
           >
-            <div className="w-11 h-11 rounded-2xl bg-[#FFFDF5] text-[#173F20] flex items-center justify-center shrink-0">
-              <FileText className="w-5 h-5" strokeWidth={2.1} />
+            <div className="w-11 h-11 rounded-2xl bg-[#FFFDF5] text-[#477A35] flex items-center justify-center shrink-0">
+              <FileText className="w-5 h-5" strokeWidth={2.2} />
             </div>
             <div className="min-w-0 flex-1">
-              <p className="text-[12px] font-semibold text-[#477A35]">Agenda Konsultasi</p>
-              <h3 className="text-[15px] font-bold text-[#173F20] truncate">
+              <p className="text-[12px] font-bold text-[#173F20]">Agenda Konsultasi</p>
+              <h3 className="text-[15px] font-extrabold text-[#173F20] truncate">
                 {latestAgenda.topic}
               </h3>
-              <p className="text-[12px] text-[#4C5C4A] mt-0.5 truncate">
+              <p className="text-[12px] font-medium text-[#263326] mt-0.5 truncate">
                 {latestAgenda.lecturerName} • {latestAgenda.dateLabel}
               </p>
             </div>
@@ -629,7 +629,7 @@ export const Groups: React.FC = () => {
                 <span className="text-[12px] font-semibold text-[#477A35]">
                   {detailAgenda.type}
                 </span>
-                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#E2F0DB] text-[#173F20]">
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#477A35] text-[#FFFDF5]">
                   {detailAgenda.status}
                 </span>
               </div>

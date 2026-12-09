@@ -186,17 +186,17 @@ export const Profile: React.FC = () => {
         </section>
 
         {/* Role Switcher Card ("One Dashboard, Different Access") */}
-        <section className="bg-[#DCE6CA] rounded-[22px] p-4 border border-[#477A35]/15 space-y-2.5">
+        <section className="bg-[#A8B98A] rounded-[22px] p-4 border border-[#173F20]/15 space-y-2.5">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-[#173F20]" />
-              <h3 className="text-[13px] font-bold text-[#173F20]">Mode Akses Akun</h3>
+              <h3 className="text-[13px] font-extrabold text-[#173F20]">Mode Akses Akun</h3>
             </div>
-            <span className="text-[11px] font-bold text-[#173F20] bg-[#FFFDF5] px-2.5 py-0.5 rounded-full">
+            <span className="text-[11px] font-bold text-[#173F20] bg-[#F5E99A] px-2.5 py-0.5 rounded-full">
               {userRole === 'pj' ? 'PJ Mata Kuliah' : 'Mahasiswa'}
             </span>
           </div>
-          <p className="text-[12px] text-[#263326]/85 leading-snug">
+          <p className="text-[12px] font-medium text-[#263326] leading-snug">
             Coba tampilan dashboard Mahasiswa reguler atau PJ Mata Kuliah (mendapat akses card
             Fitur Khusus PJ di Beranda).
           </p>
@@ -235,14 +235,14 @@ export const Profile: React.FC = () => {
               onClick={() => setActiveModal(item.id)}
               className="w-full text-left px-4 py-3.5 hover:bg-[#FBF7E9] active:bg-[#F3EEDB] transition-colors flex items-center gap-3.5"
             >
-              <div className="w-10 h-10 rounded-2xl bg-[#E2EAD3] text-[#173F20] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-2xl bg-[#A8B98A]/55 text-[#173F20] flex items-center justify-center shrink-0">
                 {item.icon}
               </div>
               <div className="min-w-0 flex-1">
                 <p className="text-[14px] font-bold text-[#173F20]">{item.label}</p>
-                <p className="text-[12px] text-[#556653] truncate">{item.subtitle}</p>
+                <p className="text-[12px] text-[#263326]/80 truncate">{item.subtitle}</p>
               </div>
-              <ChevronRight className="w-4 h-4 text-[#6D7D6B] shrink-0" />
+              <ChevronRight className="w-4 h-4 text-[#173F20] shrink-0" />
             </button>
           ))}
         </section>
