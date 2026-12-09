@@ -80,7 +80,8 @@ export const Home: React.FC<HomeProps> = ({ onOpenKelolaKelas }) => {
       <main className="px-4 pt-3 space-y-4">
         <HeroBanner
           variant="home"
-          title="Satu Ruang untuk Setiap Kelas"
+          title="Satu Ruang untuk"
+          titleHighlight="Setiap Kelas"
           description="Semua informasi kelas, dalam satu tempat!"
         />
 

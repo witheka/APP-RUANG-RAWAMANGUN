@@ -4,6 +4,7 @@ import { HeroBooksIllustration, HeroGroupIllustration, HeroHomeIllustration } fr
 interface HeroBannerProps {
   variant: 'home' | 'materi' | 'grup';
   title: string;
+  titleHighlight?: string;
   description: string;
   ctaLabel?: string;
   onCtaClick?: () => void;
@@ -12,6 +13,7 @@ interface HeroBannerProps {
 export const HeroBanner: React.FC<HeroBannerProps> = ({
   variant,
   title,
+  titleHighlight,
   description,
   ctaLabel,
   onCtaClick,
@@ -84,21 +86,27 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
 
   // Default: 'home'
   return (
-    <section className="relative overflow-hidden rounded-[26px] bg-[#A8B98A] border border-[#173F20]/15 p-5 soft-card-shadow">
+    <section className="relative overflow-hidden rounded-[26px] bg-[#173F20] text-[#FFFDF5] p-5 soft-card-shadow">
       <div
         aria-hidden="true"
-        className="absolute -right-8 -top-10 w-44 h-44 rounded-full bg-[#F5E99A]"
+        className="absolute -right-10 -top-10 w-44 h-44 rounded-full bg-[#477A35]/70"
       />
       <div
         aria-hidden="true"
-        className="absolute -left-8 -bottom-12 w-40 h-40 rounded-full bg-[#477A35]/30"
+        className="absolute -left-8 -bottom-12 w-40 h-40 rounded-full bg-[#A8B98A]/25"
       />
       <div className="relative z-10 flex items-center justify-between gap-2">
         <div className="flex-1 min-w-0">
-          <h1 className="text-[20px] font-extrabold leading-tight text-[#173F20] text-balance">
+          <h1 className="text-[20px] font-extrabold leading-tight text-[#FFFDF5] text-balance">
             {title}
+            {titleHighlight && (
+              <>
+                {' '}
+                <span className="text-[#F5E99A]">{titleHighlight}</span>
+              </>
+            )}
           </h1>
-          <p className="text-[13px] text-[#263326] font-medium mt-1.5 leading-relaxed">
+          <p className="text-[13px] text-[#FFFDF5] font-medium mt-1.5 leading-relaxed">
             {description}
           </p>
         </div>
